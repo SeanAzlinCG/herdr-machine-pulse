@@ -32,12 +32,12 @@ This is an unofficial mod. It is not affiliated with Herdr.
 
 Ask the agent in your Herdr window:
 
-> Read `~/.config/herdr-app/AGENTS.md`, then add this mod: https://github.com/prakash-sr/herdr-machine-pulse
+> Read `~/.config/herdr-app/AGENTS.md`, then add this mod: https://github.com/SeanAzlinCG/herdr-machine-pulse
 
 Or by hand:
 
 ```sh
-git clone https://github.com/prakash-sr/herdr-machine-pulse
+git clone https://github.com/SeanAzlinCG/herdr-machine-pulse
 cp -R herdr-machine-pulse/mods/machine-pulse ~/.config/herdr-app/mods/
 herdr-app do mod.open --name machine-pulse
 ```
